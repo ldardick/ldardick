@@ -25,4 +25,4 @@ I lead engineering teams to design and implement scalable, cloud-native solution
 ---
 
 ### ⚡ Fun Fact
-I enjoy turning complex infrastructure challenges into elegant, automated solutions—and sometimes explaining them with diagrams, docs, or even a README like this 😄
+I enjoy turning complex infrastructure challenges into elegant solutions, and sometimes explaining them with diagrams, docs, or even a README like this 😄
